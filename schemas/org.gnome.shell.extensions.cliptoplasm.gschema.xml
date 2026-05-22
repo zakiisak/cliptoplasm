@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.cliptoplasm" path="/org/gnome/shell/extensions/cliptoplasm/">
+    <key name="toggle-history" type="as">
+      <default><![CDATA[['<Super>v']]]></default>
+      <summary>Open clipboard history</summary>
+      <description>Keyboard shortcut used to open or close the Cliptoplasm popup.</description>
+    </key>
+    <key name="history-limit" type="i">
+      <default>20</default>
+      <range min="1" max="100"/>
+      <summary>Clipboard history size</summary>
+      <description>Maximum number of clipboard entries kept in memory.</description>
+    </key>
+    <key name="track-images" type="b">
+      <default>true</default>
+      <summary>Track images</summary>
+      <description>Whether image clipboard entries are cached and shown in history.</description>
+    </key>
+    <key name="emoji-max-results" type="i">
+      <default>420</default>
+      <range min="50" max="1000"/>
+      <summary>Emoji result count</summary>
+      <description>Maximum number of emoji results rendered in the emoji picker.</description>
+    </key>
+  </schema>
+</schemalist>

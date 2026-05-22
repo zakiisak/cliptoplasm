@@ -1,0 +1,272 @@
+.cliptoplasm-panel {
+  background-color: rgba(243, 247, 253, 0.94);
+  border: 1px solid rgba(115, 129, 148, 0.34);
+  border-radius: 12px;
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.28);
+  color: #202124;
+  padding: 7px 10px 12px;
+}
+
+.cliptoplasm-window-controls {
+  height: 28px;
+}
+
+.cliptoplasm-grabber {
+  color: rgba(37, 50, 66, 0.58);
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: -9px;
+}
+
+.cliptoplasm-close-button {
+  background-color: transparent;
+  border-radius: 6px;
+  color: #111827;
+  font-size: 20px;
+  min-height: 26px;
+  min-width: 30px;
+  padding: 0;
+}
+
+.cliptoplasm-close-button:hover {
+  background-color: rgba(15, 23, 42, 0.08);
+}
+
+.cliptoplasm-category-row {
+  spacing: 18px;
+  padding: 7px 0 16px;
+}
+
+.cliptoplasm-category {
+  background-color: transparent;
+  border-radius: 7px;
+  color: #1f2937;
+  min-height: 34px;
+  min-width: 42px;
+  padding: 2px 6px;
+}
+
+.cliptoplasm-category-content {
+  spacing: 3px;
+}
+
+.cliptoplasm-category-label {
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.cliptoplasm-category-underline {
+  background-color: #0067c0;
+  border-radius: 2px;
+  height: 4px;
+  margin-left: 8px;
+  margin-right: 8px;
+  width: 28px;
+}
+
+.cliptoplasm-category:hover {
+  background-color: rgba(15, 23, 42, 0.08);
+}
+
+.cliptoplasm-category:selected {
+  color: #0f172a;
+}
+
+.cliptoplasm-category:selected .cliptoplasm-category-label {
+  color: #0f172a;
+}
+
+.cliptoplasm-header {
+  padding: 0 8px 8px;
+}
+
+.cliptoplasm-title {
+  color: #202124;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.cliptoplasm-clear-button {
+  background-color: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  border-radius: 4px;
+  color: #111827;
+  font-size: 15px;
+  min-height: 28px;
+  padding: 2px 10px;
+}
+
+.cliptoplasm-clear-button:hover {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.cliptoplasm-scroll-view {
+  padding-right: 12px;
+}
+
+.cliptoplasm-list {
+  spacing: 9px;
+  padding: 0 16px 2px 6px;
+}
+
+.cliptoplasm-card {
+  background-color: rgba(255, 255, 255, 0.82);
+  border: 2px solid rgba(143, 157, 176, 0.18);
+  border-radius: 6px;
+  box-shadow: none;
+  color: #202124;
+  padding: 0;
+}
+
+.cliptoplasm-card.text {
+  height: 88px;
+  min-height: 88px;
+}
+
+.cliptoplasm-card.image {
+  height: 132px;
+  min-height: 132px;
+}
+
+.cliptoplasm-card:hover {
+  background-color: rgba(255, 255, 255, 0.96);
+}
+
+.cliptoplasm-card:selected {
+  border-color: rgba(0, 103, 192, 0.95);
+}
+
+.cliptoplasm-card-content {
+  padding: 12px 12px 10px;
+}
+
+.cliptoplasm-card-preview {
+  color: #202124;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.cliptoplasm-card-action {
+  background-color: transparent;
+  border-radius: 5px;
+  color: rgba(17, 24, 39, 0.62);
+  min-height: 26px;
+  min-width: 26px;
+  padding: 2px;
+}
+
+.cliptoplasm-card-action:hover {
+  background-color: rgba(15, 23, 42, 0.08);
+  color: #111827;
+}
+
+.cliptoplasm-card-action.pinned {
+  color: #0067c0;
+}
+
+.cliptoplasm-card-image-icon {
+  color: #0067c0;
+  padding-right: 8px;
+}
+
+.cliptoplasm-card-image-preview {
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(143, 157, 176, 0.32);
+  border-radius: 5px;
+  color: #0067c0;
+  margin-right: 10px;
+  min-height: 64px;
+  min-width: 82px;
+  padding: 2px;
+}
+
+.cliptoplasm-card-detail {
+  color: rgba(32, 33, 36, 0.62);
+  font-size: 13px;
+}
+
+.cliptoplasm-emoji-view {
+  padding: 0 16px 2px 6px;
+  spacing: 8px;
+}
+
+.cliptoplasm-emoji-results {
+  spacing: 8px;
+}
+
+.cliptoplasm-emoji-search {
+  background-color: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(143, 157, 176, 0.36);
+  border-radius: 5px;
+  color: #202124;
+  font-size: 16px;
+  min-height: 40px;
+  padding: 0 12px;
+  width: 320px;
+}
+
+.cliptoplasm-emoji-search:focus {
+  border-bottom: 2px solid #0067c0;
+}
+
+.cliptoplasm-emoji-group-title {
+  color: rgba(32, 33, 36, 0.64);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 2px 2px;
+}
+
+.cliptoplasm-emoji-grid {
+  spacing: 6px;
+}
+
+.cliptoplasm-emoji-row {
+  spacing: 6px;
+}
+
+.cliptoplasm-emoji-button {
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #202124;
+  font-size: 25px;
+  min-height: 48px;
+  min-width: 50px;
+  padding: 0;
+}
+
+.cliptoplasm-emoji-button:hover {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-color: rgba(143, 157, 176, 0.30);
+}
+
+.cliptoplasm-emoji-button:selected {
+  background-color: rgba(0, 103, 192, 0.13);
+  border-color: rgba(0, 103, 192, 0.78);
+}
+
+.cliptoplasm-emoji-empty {
+  color: rgba(32, 33, 36, 0.62);
+  font-size: 15px;
+  padding: 36px 0;
+}
+
+.cliptoplasm-empty-state {
+  padding: 38px 16px 42px;
+}
+
+.cliptoplasm-empty-title {
+  color: #111827;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.cliptoplasm-empty-subtitle {
+  color: rgba(17, 24, 39, 0.62);
+  font-size: 15px;
+  padding-top: 8px;
+  text-align: center;
+}

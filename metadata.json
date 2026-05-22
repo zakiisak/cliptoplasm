@@ -1,0 +1,8 @@
+{
+  "uuid": "cliptoplasm@local",
+  "name": "Cliptoplasm",
+  "description": "Windows 11-style Super+V clipboard history popup for GNOME Shell Wayland.",
+  "shell-version": ["50"],
+  "url": "https://github.com/isak/cliptoplasm",
+  "settings-schema": "org.gnome.shell.extensions.cliptoplasm"
+}
