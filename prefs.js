@@ -42,6 +42,17 @@ export default class CliptoplasmPreferences extends ExtensionPreferences {
         settings.bind('track-images', trackImagesRow, 'active', Gio.SettingsBindFlags.DEFAULT);
         group.add(trackImagesRow);
 
+        const appearanceGroup = new Adw.PreferencesGroup({
+            title: 'Appearance',
+        });
+
+        const darkModeRow = new Adw.SwitchRow({
+            title: 'Dark Mode',
+            subtitle: 'Use a dark theme for the popup.',
+        });
+        settings.bind('dark-mode', darkModeRow, 'active', Gio.SettingsBindFlags.DEFAULT);
+        appearanceGroup.add(darkModeRow);
+
         const emojiGroup = new Adw.PreferencesGroup({
             title: 'Emoji',
         });
@@ -60,6 +71,7 @@ export default class CliptoplasmPreferences extends ExtensionPreferences {
         emojiGroup.add(emojiMaxResultsRow);
 
         page.add(group);
+        page.add(appearanceGroup);
         page.add(emojiGroup);
         window.add(page);
     }

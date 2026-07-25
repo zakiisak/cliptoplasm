@@ -270,3 +270,112 @@
   padding-top: 8px;
   text-align: center;
 }
+
+.cliptoplasm-panel.dark {
+  background-color: rgba(31, 35, 43, 0.94);
+  border-color: rgba(148, 163, 184, 0.28);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.46);
+  color: #f3f6fb;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-grabber {
+  color: rgba(226, 232, 240, 0.54);
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-close-button {
+  color: #f8fafc;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-close-button:hover,
+.cliptoplasm-panel.dark .cliptoplasm-category:hover,
+.cliptoplasm-panel.dark .cliptoplasm-card-action:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-category,
+.cliptoplasm-panel.dark .cliptoplasm-category-label,
+.cliptoplasm-panel.dark .cliptoplasm-title,
+.cliptoplasm-panel.dark .cliptoplasm-card-preview,
+.cliptoplasm-panel.dark .cliptoplasm-emoji-button,
+.cliptoplasm-panel.dark .cliptoplasm-empty-title {
+  color: #f3f6fb;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-category:selected,
+.cliptoplasm-panel.dark .cliptoplasm-category:selected .cliptoplasm-category-label {
+  color: #ffffff;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-category-underline {
+  background-color: #4aa3ff;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-clear-button {
+  background-color: rgba(255, 255, 255, 0.10);
+  border-color: rgba(203, 213, 225, 0.20);
+  color: #f8fafc;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-clear-button:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-card {
+  background-color: rgba(45, 51, 62, 0.88);
+  border-color: rgba(203, 213, 225, 0.14);
+  color: #f3f6fb;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-card:hover {
+  background-color: rgba(55, 63, 76, 0.96);
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-card:selected {
+  border-color: rgba(74, 163, 255, 0.95);
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-card-action {
+  color: rgba(226, 232, 240, 0.70);
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-card-action:hover {
+  color: #ffffff;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-card-action.pinned,
+.cliptoplasm-panel.dark .cliptoplasm-card-image-icon {
+  color: #4aa3ff;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-card-image-preview {
+  background-color: rgba(15, 23, 42, 0.38);
+  border-color: rgba(203, 213, 225, 0.22);
+  color: #4aa3ff;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-card-detail,
+.cliptoplasm-panel.dark .cliptoplasm-emoji-group-title,
+.cliptoplasm-panel.dark .cliptoplasm-emoji-empty,
+.cliptoplasm-panel.dark .cliptoplasm-empty-subtitle {
+  color: rgba(226, 232, 240, 0.68);
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-emoji-search {
+  background-color: rgba(15, 23, 42, 0.42);
+  border-color: rgba(203, 213, 225, 0.24);
+  color: #f8fafc;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-emoji-search:focus {
+  border-bottom-color: #4aa3ff;
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-emoji-button:hover {
+  background-color: rgba(255, 255, 255, 0.11);
+  border-color: rgba(203, 213, 225, 0.26);
+}
+
+.cliptoplasm-panel.dark .cliptoplasm-emoji-button:selected {
+  background-color: rgba(74, 163, 255, 0.18);
+  border-color: rgba(74, 163, 255, 0.88);
+}

@@ -17,11 +17,15 @@ export default class CliptoplasmExtension extends Extension {
         this._previousWindow = null;
         this._popup = null;
         this._historyChangedDisconnect = null;
+        this._darkModeChangedId = 0;
 
         this._clipboardManager = new ClipboardManager(this._settings);
         this._clipboardManager.start();
         this._historyChangedDisconnect = this._clipboardManager.onChanged(history => {
             this._popup?.setHistory(history);
+        });
+        this._darkModeChangedId = this._settings.connect('changed::dark-mode', () => {
+            this._popup?.setDarkMode(this._settings.get_boolean('dark-mode'));
         });
 
         this._pasteController = new PasteController();
@@ -41,6 +45,11 @@ export default class CliptoplasmExtension extends Extension {
 
         this._historyChangedDisconnect?.();
         this._historyChangedDisconnect = null;
+
+        if (this._darkModeChangedId) {
+            this._settings.disconnect(this._darkModeChangedId);
+            this._darkModeChangedId = 0;
+        }
 
         this._clipboardManager?.destroy();
         this._clipboardManager = null;
@@ -65,6 +74,7 @@ export default class CliptoplasmExtension extends Extension {
         const popup = new ClipboardPopup({
             history: this._clipboardManager.history,
             emojiMaxResults: this._settings.get_int('emoji-max-results'),
+            darkMode: this._settings.get_boolean('dark-mode'),
             previousWindow: this._previousWindow,
             onClose: () => this._closePopup(),
             onPaste: item => this._pasteItem(item),

@@ -20,9 +20,10 @@ const EMOJI_COLUMNS = 6;
 const EMOJI_MAX_RESULTS = 420;
 
 export class ClipboardPopup {
-    constructor({history, emojiMaxResults, previousWindow, onClose, onPaste, onDelete, onPin, onClear}) {
+    constructor({history, emojiMaxResults, darkMode, previousWindow, onClose, onPaste, onDelete, onPin, onClear}) {
         this.history = [...history];
         this._emojiMaxResults = emojiMaxResults ?? EMOJI_MAX_RESULTS;
+        this._darkMode = darkMode ?? false;
         this.previousWindow = previousWindow;
         this.selectedIndex = this.history.length > 0 ? 0 : -1;
         this.isOpen = false;
@@ -48,7 +49,7 @@ export class ClipboardPopup {
         this._tabUnderlines = new Map();
 
         this.actor = new St.BoxLayout({
-            style_class: 'cliptoplasm-panel',
+            style_class: this._panelStyleClass(),
             vertical: true,
             reactive: true,
             can_focus: true,
@@ -58,6 +59,15 @@ export class ClipboardPopup {
         });
 
         this._build();
+    }
+
+    setDarkMode(darkMode) {
+        this._darkMode = darkMode;
+        this.actor?.set_style_class_name(this._panelStyleClass());
+    }
+
+    _panelStyleClass() {
+        return `cliptoplasm-panel ${this._darkMode ? 'dark' : 'light'}`;
     }
 
     open() {

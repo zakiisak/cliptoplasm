@@ -15,6 +15,7 @@ Cliptoplasm is a GNOME Shell extension that brings a Windows 11-style `Super+V` 
 - Configurable history size.
 - Optional image tracking.
 - Configurable maximum emoji result count.
+- Optional dark mode.
 - Windows 11-inspired visual style.
 
 ## Requirements
@@ -91,6 +92,7 @@ Open the extension preferences from GNOME Extensions to configure:
 
 - History Count: number of entries kept in memory, from 1 to 100.
 - Track Images: enable or disable image clipboard history.
+- Dark Mode: use a dark theme for the popup.
 - Emoji Result Count: maximum number of emoji buttons rendered in the picker, from 50 to 1000.
 
 The default shortcut is `Super+V`.

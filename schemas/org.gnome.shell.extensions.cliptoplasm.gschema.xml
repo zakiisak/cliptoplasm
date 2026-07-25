@@ -23,5 +23,10 @@
       <summary>Emoji result count</summary>
       <description>Maximum number of emoji results rendered in the emoji picker.</description>
     </key>
+    <key name="dark-mode" type="b">
+      <default>false</default>
+      <summary>Dark mode</summary>
+      <description>Whether the Cliptoplasm popup uses a dark color theme.</description>
+    </key>
   </schema>
 </schemalist>
